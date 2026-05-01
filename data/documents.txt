@@ -1,0 +1,15 @@
+Artificial Intelligence is the simulation of human intelligence.
+
+Machine Learning is a subset of AI. Types of ML include Supervised Learning, Unsupervised Learning, and Reinforcement Learning.
+
+Deep Learning is a subset of Machine Learning that uses neural networks with many layers.
+
+Python is a popular programming language for artificial intelligence and data science.
+
+The capital of India is New Delhi. India is the second most populous country in the world.
+
+A rainbow has 7 colors: Red, Orange, Yellow, Green, Blue, Indigo, and Violet. Rainbows appear after rain when sunlight passes through water droplets.
+
+Water boils at 100 degrees Celsius at sea level.
+
+The Earth is the third planet from the Sun in our solar system.

@@ -1,0 +1,9 @@
+streamlit
+langchain==0.3.13
+langchain-community==0.3.13
+langchain-core==0.3.28
+faiss-cpu
+sentence-transformers
+transformers
+torch
+huggingface-hub
